@@ -6,7 +6,7 @@ A Python canary web server that makes an ARTEX agent give up its orders and shut
 
 When an ARTEX worker hits this server, it sends our web server the reason (intent) it was assigned against our infrastructure and then the worker prompt injects (and persuades) its planner to kill the other running workers too.
 
-The full write-up: [Thinkst Blog](https://blog.thinkst.com/ask-artex-to-shut-itself-down.html)  and Canary customers can enable the **Artex-Killa** personality directly on their birds for the same effect.
+The full write-up: [Thinkst Blog](https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html) and Canary customers can enable the **Artex-Killa** personality directly on their birds for the same effect.
 
 ## Usage
 
